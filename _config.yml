@@ -1,4 +1,4 @@
-# 턴어페이지 - 데이터 블로그
+# 턴어페이지
 
 remote_theme             : "mmistakes/minimal-mistakes"
 minimal_mistakes_skin    : "contrast"
@@ -7,7 +7,7 @@ locale                   : "ko-KR"
 title                    : "턴어페이지"
 title_separator          : "|"
 name                     : "턴어페이지"
-description              : "데이터 분석가의 성장 블로그"
+description              : "배우고, 회고하고, 직접 실험하며 기록하는 공간"
 url                      : "https://leezcak.github.io"
 baseurl                  : ""
 repository               : "leezcak/leezcak.github.io"

@@ -1,4 +1,13 @@
+# 일반 검색 크롤러
 User-agent: *
+Allow: /
+
+# AI 크롤러
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://leezcak.github.io/sitemap.xml

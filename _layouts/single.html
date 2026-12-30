@@ -60,6 +60,14 @@ layout: default
         {% include page__date.html %}
       </footer>
 
+      {% if page.id %}
+        <div class="page__iine">
+          <span class="page__iine-label" aria-hidden="true">좋아요</span>
+          <button class="iine-button" aria-label="이 글 좋아요"></button>
+        </div>
+        <script src="https://cdn.jsdelivr.net/gh/welpo/iine@main/iine.mini.js" defer></script>
+      {% endif %}
+
       {% if page.share %}{% include social-share.html %}{% endif %}
 
       {% include post_pagination.html %}
