@@ -1,32 +1,11 @@
 main:
 
 categories:
-  - title: "Data"
-    url: /categories/data/
-    children:
-      - title: "SQL"
-        url: /categories/sql/
-      - title: "Python"
-        url: /categories/python/
-      - title: "Statistics"
-        url: /categories/statistics/
-      - title: "Product Analytics"
-        url: /categories/product-analytics/
-
-  - title: "Data Engineering"
-    url: /categories/data-engineering/
-
   - title: "Growth"
     url: /categories/growth/
     children:
-      - title: "Study Log"
-        url: /categories/study-log/
       - title: "Retrospective"
         url: /categories/retrospective/
-      - title: "AI"
-        url: /categories/ai/
-      - title: "Reading"
-        url: /categories/reading/
 
   - title: "About"
     url: /about/
