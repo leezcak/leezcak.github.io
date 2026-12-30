@@ -3,9 +3,9 @@ main:
 categories:
   - title: "Growth"
     url: /categories/growth/
-    children:
-      - title: "Retrospective"
-        url: /categories/retrospective/
+
+  - title: "Retrospective"
+    url: /categories/retrospective/
 
   - title: "About"
     url: /about/
