@@ -112,7 +112,12 @@ code {
   align-items: center;
   justify-content: center;
   gap: 0.4em;
-  margin-top: 1.75em;
+  /* 앞선 float(본문·메타)와 겹치지 않는 일반 블록 흐름으로 배치 */
+  position: static;
+  float: none;
+  clear: both;
+  width: 100%;
+  margin: 2em 0 1em;
   color: #6b7280;
   font-size: 0.85em;
 }
