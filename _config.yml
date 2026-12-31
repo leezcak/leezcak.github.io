@@ -4,18 +4,19 @@ remote_theme             : "mmistakes/minimal-mistakes"
 minimal_mistakes_skin    : "contrast"
 
 locale                   : "ko-KR"
-title                    : "아이린라이츠"
+title                    : "irenewrites"
 title_separator          : "|"
 name                     : "아이린라이츠"
 description              : "배우고, 회고하고, 직접 실험하며 기록하는 공간"
 url                      : "https://leezcak.github.io"
 baseurl                  : ""
 repository               : "leezcak/leezcak.github.io"
-masthead_title           : "아이린라이츠"
+masthead_title           : "irenewrites"
+subtitle                 : "아이린라이츠"
 breadcrumbs              : true
 words_per_minute         : 150
 enable_copy_code_button  : true
-copyright                : "아이린라이츠"
+copyright                : "irenewrites"
 
 comments:
   provider               : "giscus"
