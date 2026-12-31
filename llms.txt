@@ -18,6 +18,7 @@
 
 ## 글
 
+- [2026 연말 회고](https://leezcak.github.io/categories/retrospective/2026-year-review/): 커리어만 보던 나에게 인생의 관점을 넓혀 주고, 인생을 즐기는 법을 배운 1년을 돌아본 회고.
 - [2025 연말 회고](https://leezcak.github.io/categories/retrospective/2025-year-review/): 가장 많이 몰입했고, 커리어와 성장에 대한 관점을 열어준 1년을 돌아본 회고.
 - [미약한 시작](https://leezcak.github.io/categories/growth/first/): 블로그를 처음 열며 이 공간에 무엇을 기록할지 다짐한 첫 글.
 
