@@ -46,12 +46,16 @@ code {
   font-family: 'D2Coding', 'Fira Code', monospace;
 }
 
-/* 사이드바 고정 */
-.sidebar {
-  position: sticky;
-  top: 70px;
-  height: fit-content;
-  align-self: flex-start;
+/* 사이드바 고정 (데스크톱 레이아웃에서만)
+   모바일(< $large)에서는 테마 기본대로 일반 흐름에 두어야
+   팔로우·토글 메뉴가 스크롤 시 본문 글자와 겹치지 않는다. */
+@include breakpoint($large) {
+  .sidebar {
+    position: sticky;
+    top: 70px;
+    height: fit-content;
+    align-self: flex-start;
+  }
 }
 .author__urls-wrapper {
   display: block !important;
