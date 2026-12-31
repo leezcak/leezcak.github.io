@@ -4,7 +4,7 @@ layout: single
 permalink: /about/
 ---
 
-안녕하세요, 턴어페이지입니다.
+안녕하세요, 아이린라이츠(irenewrites)입니다.
 
 배우고, 회고하고, 직접 실험하며 기록하는 공간입니다.
 

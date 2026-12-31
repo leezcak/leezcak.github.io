@@ -1,21 +1,21 @@
-# 턴어페이지
+# 아이린라이츠 (irenewrites)
 
 remote_theme             : "mmistakes/minimal-mistakes"
 minimal_mistakes_skin    : "contrast"
 
 locale                   : "ko-KR"
-title                    : "턴어페이지"
+title                    : "아이린라이츠"
 title_separator          : "|"
-name                     : "턴어페이지"
+name                     : "아이린라이츠"
 description              : "배우고, 회고하고, 직접 실험하며 기록하는 공간"
 url                      : "https://leezcak.github.io"
 baseurl                  : ""
 repository               : "leezcak/leezcak.github.io"
-masthead_title           : "턴어페이지"
+masthead_title           : "아이린라이츠"
 breadcrumbs              : true
 words_per_minute         : 150
 enable_copy_code_button  : true
-copyright                : "턴어페이지"
+copyright                : "아이린라이츠"
 
 comments:
   provider               : "giscus"
@@ -44,7 +44,7 @@ naver_site_verification  : "293f3558daea86719605bfc56f235d97b108e32a"
 og_image                 : "/assets/images/og-default.png"
 social:
   type                   : "Person"
-  name                   : "턴어페이지"
+  name                   : "아이린라이츠"
   links:
     - "https://github.com/leezcak"
     - "https://www.linkedin.com/in/ireneyejin-lee/"
@@ -53,7 +53,7 @@ analytics:
   provider               : false
 
 author:
-  name: "턴어페이지"
+  name: "아이린라이츠"
   links:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
